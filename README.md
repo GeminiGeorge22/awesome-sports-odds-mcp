@@ -56,6 +56,7 @@ One entry per book or book network.
 |---|---|---|---|
 | [Polymarket MCP Server](https://github.com/caiovicentino/polymarket-mcp-server) | Community, open source | Polymarket markets, prices, order books, positions | MCP server for analysing and trading Polymarket prediction markets, with real-time WebSocket monitoring and safety controls. |
 | [kalshi-mcp-server](https://github.com/cejor6/kalshi-mcp-server) | Community, open source | Kalshi markets over REST and WebSocket | Self-hosted MCP server for Kalshi with native RSA-PSS auth, rate limiting and a prepare/confirm order flow, listed in the official MCP Registry. |
+| [MatchWire](https://matchwire.win/docs/mcp/) (maintained by us) | Official, hosted | Kalshi, Polymarket US, Polymarket International, Predict.fun, SX Bet; cross-venue game and market ID mapping | Hosted MCP server that returns one row per sports game matched across venues, with each venue's own market ID. Mapping only, no prices; API key required, 14-day trial on Starter. |
 
 ## Documentation MCPs for builders
 
